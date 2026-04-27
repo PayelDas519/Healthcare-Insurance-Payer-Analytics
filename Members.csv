@@ -1,0 +1,6 @@
+MemberID,FirstName,LastName,DOB,Gender,PlanType,JoinDate,State
+1001,Alice,Smith,1987-05-12,F,PPO,2021-01-10,NY
+1002,John,Doe,1979-09-22,M,HMO,2022-06-15,CA
+1003,Emma,Johnson,1990-03-14,F,EPO,2021-08-01,TX
+1004,Michael,Brown,1982-11-03,M,PPO,2020-04-20,FL
+1005,Sophia,Davis,1995-07-07,F,HMO,2023-01-10,WA
